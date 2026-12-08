@@ -1,0 +1,8 @@
+google-genai
+python-dotenv
+pydantic
+tiktoken
+numpy
+matplotlib
+transformers
+torch

@@ -1,0 +1,30 @@
+"""Golden sets for Task 4. (ticket, category, priority)"""
+TICKETS = [
+    ("I was charged twice for this month, please refund today.", "Billing", "High"),
+    ("Can you send me last month's invoice?", "Billing", "Low"),
+    ("My plan price shows wrong on the next bill.", "Billing", "Medium"),
+    ("Money was debited but my subscription is still inactive.", "Billing", "High"),
+    ("How do I change the billing address on invoices?", "Billing", "Low"),
+    ("The app crashes every time and our whole team cannot work.", "Technical", "High"),
+    ("Export to PDF fails sometimes, CSV works.", "Technical", "Medium"),
+    ("Dark mode text looks slightly faded.", "Technical", "Low"),
+    ("Your server is down and customers cannot place orders.", "Technical", "High"),
+    ("Search results load very slowly since yesterday.", "Technical", "Medium"),
+    ("Someone else logged into my account and changed my email.", "Account", "High"),
+    ("How do I update my profile photo?", "Account", "Low"),
+    ("Password reset mail is not arriving and I am locked out.", "Account", "High"),
+    ("Please add a new user to our company account.", "Account", "Medium"),
+    ("I want to change my display name.", "Account", "Low"),
+]
+RESUMES = [
+    ("Arun Kumar is a developer with 3 years of experience in Python, Django and SQL.",
+     "Arun Kumar", ["Python", "Django", "SQL"], 3),
+    ("Meena has worked for 5 years as an analyst using Excel and Power BI.",
+     "Meena", ["Excel", "Power BI"], 5),
+    ("Fresher Karthik knows Java and HTML and has no work experience.",
+     "Karthik", ["Java", "HTML"], 0),
+    ("Divya, 2 years in data science, skilled in Pandas, scikit-learn and NumPy.",
+     "Divya", ["Pandas", "scikit-learn", "NumPy"], 2),
+    ("For the past 7 years Rahul has built cloud systems with AWS and Docker.",
+     "Rahul", ["AWS", "Docker"], 7),
+]
