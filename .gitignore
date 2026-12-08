@@ -1,0 +1,5 @@
+.env
+venv/
+__pycache__/
+.cache.json
+.env'n.cache.json'n__pycache/'nvenv/

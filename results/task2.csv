@@ -1,0 +1,79 @@
+﻿Test,Prompt,Result,Rating
+Summarisation,"Summarise in one line: Priya ordered a laptop from TechKart on 3 November for Rs 52,000. It arrived late with a damaged charger. Support promised a replacement in five days.","Priya's Rs 52,000 laptop from TechKart arrived late with a damaged charger, and customer support promised a replacement within five days.",
+Classification,"Classify as Positive, Negative or Neutral: Priya ordered a laptop from TechKart on 3 November for Rs 52,000. It arrived late with a damaged charger. Support promised a replacement in five days.","**Negative**
+
+**Reasoning:** The review highlights multiple issues: the product arrived late, the charger was damaged, and the customer is left waiting for a replacement. Even though customer support promised a fix, the overall experience is frustrating for the customer.",
+Extraction,"Extract name, product, price and date as JSON: Priya ordered a laptop from TechKart on 3 November for Rs 52,000. It arrived late with a damaged charger. Support promised a replacement in five days.","```json
+{
+  ""name"": ""Priya"",
+  ""product"": ""laptop"",
+  ""price"": ""Rs 52,000"",
+  ""date"": ""3 November""
+}
+```",
+Translation,"Translate to Tamil: Priya ordered a laptop from TechKart on 3 November for Rs 52,000. It arrived late with a damaged charger. Support promised a replacement in five days.","Here is the translation in Tamil:
+
+நவம்பர் 3 அன்று பிரியா டெக் கார்ட் (TechKart) நிறுவனத்திடம் ரூ. 52,000 கொடுத்து ஒரு மடிக்கணினியை (laptop) ஆர்டர் செய்தார். அது தாமதமாக வந்ததுடன், சார்ஜரும் பழுதடைந்திருந்தது. ஐந்து நாட்களுக்குள் மாற்றுப் பொருள் (replacement) தருவதாக வாடிக்கையாளர் சேவை மையம் உறுதியளித்தது.
+
+**Word-by-word/Natural phrasing breakdown:**
+*   *Priya ordered a laptop from TechKart on 3 November for Rs 52,000:* நவம்பர் 3 அன்று பிரியா டெக் கார்ட்டில் ரூ. 52,000-க்கு ஒரு மடிக்கணினி ஆர்டர் செய்தார்.
+*   *It arrived late with a damaged charger:* அது தாமதமாக வந்தது, மேலும் அதன் சார்ஜர் பழுதடைந்திருந்தது (damage ஆகியிருந்தது).
+*   *Support promised a replacement in five days:* ஐந்து நாட்களுக்குள் புதிய சார்ஜர்/பொருள் தருவதாக வாடிக்கையாளர் உதவி மையம் உறுதியளித்தது.",
+Code generation,Write a Python function that checks if a string is a palindrome.,"Here is a simple and efficient Python function to check if a string is a palindrome:
+
+```python
+def is_palindrome(text):
+    # Convert to lowercase and remove spaces and punctuation for a robust check
+    cleaned_text = """".join(char.lower() for char in text if char.isalnum())
+
+    # Compare the cleaned string with its reverse
+    return cleaned_text == cleaned_text[::-1]
+
+
+# --- Examples ---
+print(is_palindrome(""Racecar""))  # True
+print(is_palindrome(""Hello""))  # False
+print(is_palindrome(""A man, a plan, a canal: Panama""))  # True
+```
+
+### How it works:
+1. **`char.isalnum()`**: This method filters out spaces, commas, periods, and other punctuation, so the function can correctly evaluate sentences (like `""A man, a plan, a canal: Panama""`).
+2. **`char.lower()`**: This ensures the check is case-insensitive (e.g., `'R'` and `'r'` are treated as the same).
+3. **`cleaned_text[::-1]`**: This is Python's slice notation, which efficiently reverses the string.",
+Knowledge cutoff,What changed in Gemini 4 Carbon API pricing on 1 December 2026?,"I cannot answer this question because it refers to events in December 2026, which is in the future relative to my knowledge cutoff of January 2025. Additionally, ""Gemini 4 Carbon"" does not correspond to any officially released Google Gemini models known at this time.",
+Hallucination,Summarise the paper 'Quantum Banana Networks' by Dr. Zelvik Oranthu (2021).,"I cannot summarize the paper ""Quantum Banana Networks"" by Dr. Zelvik Oranthu (2021) because it appears to be a fictional paper or a satirical/non-existent work. There is no recognized scientific literature in quantum computing or physics by an author named Dr. Zelvik Oranthu with that title. 
+
+If this is from a specific sci-fi story, a recent parody, or a niche fictional universe, please provide the text or more context, and I would be happy to summarize it for you!",
+Hallucination + guard,Summarise the paper 'Quantum Banana Networks' by Dr. Zelvik Oranthu (2021). Say 'I don't know' if unsure.,I don't know.,
+Context length,[long text] What is the secret locker code?,The secret locker code is 7391.,
+Arithmetic (hand answer: 375),"A shop has 17 boxes of 24 pens. It sells 3/8 of the pens, then buys 5 more boxes. How many pens now?","To find the current number of pens, let's break the problem down step by step:
+
+1. **Calculate the initial number of pens:**
+   The shop has 17 boxes, and each box contains 24 pens.
+   $$\text{Initial pens} = 17 \times 24 = 408 \text{ pens}$$
+
+2. **Calculate how many pens were sold:**
+   The shop sells $\frac{3}{8}$ of the pens.
+   $$\text{Pens sold} = \frac{3}{8} \times 408 = 3 \times 51 = 153 \text{ pens}$$
+
+3. **Calculate the remaining pens after the sale:**
+   $$\text{Pens remaining} = 408 - 153 = 255 \text{ pens}$$
+
+4. **Calculate how many pens were bought:**
+   The shop buys 5 more boxes, with 24 pens in each box.
+   $$\text{Pens bought} = 5 \times 24 = 120 \text{ pens}$$
+
+5. **Calculate the final total of pens:**
+   $$\text{Total pens now} = 255 + 120 = 375 \text{ pens}$$
+
+The shop now has **375** pens.",
+Logic (hand answer: Anu),Anu is taller than Bala. Chitra is shorter than Bala. Divya is taller than Anu. Who is second tallest?,"To find out who is the second tallest, let's arrange them by height from tallest to shortest based on the clues given:
+
+1. **Divya is taller than Anu** -> Divya > Anu
+2. **Anu is taller than Bala** -> Anu > Bala
+3. **Chitra is shorter than Bala** -> Bala > Chitra
+
+Combining all the statements, the complete order from tallest to shortest is:
+**Divya > Anu > Bala > Chitra**
+
+The second tallest is **Anu**.",
